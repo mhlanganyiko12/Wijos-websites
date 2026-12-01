@@ -233,7 +233,68 @@ margin: 5px;
 <h3>WIJOS Autospa</h3>
 <p>Mobile car washing, vehicle cleaning and detailing services.</p>
 </div>
+<section id="quotation">
+<h2>REQUEST A QUOTATION</h2>
 
+<p>Tell us about your project. Our team will be happy to assist.</p>
+
+<form id="quoteForm" style="max-width:550px;margin:25px auto;text-align:left;">
+
+<label>Full Name</label>
+<input id="customerName" type="text" required placeholder="Enter your name" style="width:100%;padding:13px;margin:10px 0;">
+
+<label>Contact Number</label>
+<input id="customerPhone" type="tel" required placeholder="Your phone number" style="width:100%;padding:13px;margin:10px 0;">
+
+<label>Your Location</label>
+<input id="customerArea" type="text" required placeholder="e.g. Pretoria, Soshanguve" style="width:100%;padding:13px;margin:10px 0;">
+
+<label>Service Required</label>
+<select id="customerService" required style="width:100%;padding:13px;margin:10px 0;">
+<option value="">Select a service</option>
+<option>Construction & Building</option>
+<option>Painting & Renovations</option>
+<option>Maintenance & Repairs</option>
+<option>WIJOS Autospa</option>
+<option>Commercial Projects</option>
+</select>
+
+<label>Describe Your Project</label>
+<textarea id="customerMessage" required placeholder="Tell us what you need..." style="width:100%;padding:13px;margin:10px 0;height:120px;"></textarea>
+
+<button type="submit" class="button" style="border:none;cursor:pointer;width:100%;">
+SUBMIT ENQUIRY
+</button>
+
+</form>
+
+<script>
+document.getElementById("quoteForm").addEventListener("submit", function(e) {
+e.preventDefault();
+
+const name = document.getElementById("customerName").value;
+const phone = document.getElementById("customerPhone").value;
+const area = document.getElementById("customerArea").value;
+const service = document.getElementById("customerService").value;
+const message = document.getElementById("customerMessage").value;
+
+const text = `NEW WIJOS QUOTATION REQUEST
+
+Name: ${name}
+Phone: ${phone}
+Location: ${area}
+Service: ${service}
+
+Project Details:
+${message}`;
+
+const url = "https://wa.me/27691131365?text=" + encodeURIComponent(text);
+
+window.open(url, "_blank");
+});
+</script>
+
+</section>
 </div>
 </section>
 </div>
