@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="WIJOS Projects & Services — construction, renovations, painting and digital website services in Gauteng.">
+  <title>WIJOS Projects & Services | Building the Future</title>
+  <style>
+    :root{--black:#101010;--dark:#191919;--gold:#d5ad55;--cream:#f5f1e8;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:#fff;color:#222;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .topbar{background:#090909;color:#ddd;padding:9px 6%;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:var(--black);color:#fff;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:18px;position:sticky;top:0;z-index:10;border-bottom:1px solid #393126}
+    .brand{font-weight:900;letter-spacing:1.4px;font-size:20px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:22px;font-size:13px}nav a:hover{color:var(--gold)}
+    .hero{min-height:590px;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.48)),url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:white;padding:80px 8%}
+    .hero-content{max-width:720px}.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:3px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.04;margin:18px 0 22px;letter-spacing:-2px}
+    .hero p{font-size:18px;color:#e4e4e4;max-width:600px;margin-bottom:30px}
+    .btn{display:inline-block;background:var(--gold);color:#171717;padding:14px 22px;font-weight:bold;border-radius:2px;margin:5px 8px 5px 0}
+    .btn.outline{background:transparent;color:#fff;border:1px solid var(--gold)}
+    section{padding:78px 8%}.section-head{max-width:700px;margin-bottom:38px}.section-head .eyebrow{color:#9c762c}
+    h2{font-size:clamp(30px,4vw,44px);line-height:1.15;margin:12px 0 16px;color:#151515}
+    .muted{color:#666}.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+    .about-card{background:var(--black);color:white;padding:36px;border-left:5px solid var(--gold)}
+    .about-card strong{color:var(--gold);font-size:32px;display:block;margin-bottom:8px}
+    .services{background:var(--cream)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;padding:28px;border:1px solid #e8e1d4;min-height:210px}
+    .number{color:#b58a35;font-weight:900;font-size:13px;letter-spacing:2px}
+    .card h3{margin:12px 0;font-size:20px}.card p{color:#666;font-size:14px}
+    .digital{background:#141414;color:#fff}.digital h2{color:#fff}.digital p{color:#d0d0d0}
+    .digital .card{background:#202020;border-color:#383838;color:#fff}.digital .card h3{color:#fff}.digital .card p{color:#ccc}
+    .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .project{height:230px;background:#ddd center/cover;position:relative;display:flex;align-items:end}
+    .project:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.8))}
+    .project span{position:relative;z-index:1;color:#fff;padding:18px;font-weight:bold}
+    .project:nth-child(1){background-image:url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80')}
+    .project:nth-child(2){background-image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80')}
+    .project:nth-child(3){background-image:url('https://images.unsplash.com/photo-1508450859948-4e04fabaa4ea?auto=format&fit=crop&w=900&q=80')}
+    .cta{background:var(--gold);padding:55px 8%;display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
+    .cta h2{margin:0;max-width:650px}.cta .btn{background:#111;color:#fff}
+    .contact{background:#f7f7f7}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}
+    form{display:grid;gap:12px}input,textarea{width:100%;padding:14px;border:1px solid #ccc;font:inherit;background:white}textarea{min-height:120px}
+    button{border:0;cursor:pointer;font:inherit}
+    footer{background:#090909;color:#bbb;padding:38px 8%;font-size:13px}
+    footer .brand{color:white;margin-bottom:12px}footer p{max-width:650px}
+    @media(max-width:760px){header{align-items:flex-start;flex-direction:column}nav{gap:13px;flex-wrap:wrap}.hero{min-height:540px;padding:65px 7%}.about-grid,.contact-grid{grid-template-columns:1fr}.cards,.projects-grid{grid-template-columns:1fr}.project{height:210px}section{padding:60px 7%}.topbar{display:block}.topbar span{display:block}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><span>GAUTENG, SOUTH AFRICA</span><span>Construction • Projects • Digital Solutions</span></div>
+  <header>
+    <a class="brand" href="#home">WIJOS <span>PROJECTS & SERVICES</span></a>
+    <nav>
+      <a href="#about">About</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#digital">Digital</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">Built on commitment. Driven by quality.</div>
+        <h1>BUILDING IDEAS.<br><span style="color:var(--gold)">CREATING VALUE.</span></h1>
+        <p>WIJOS Projects & Services is a growing Gauteng-based business concept focused on construction, property improvements and practical digital solutions for businesses.</p>
+        <a class="btn" href="#contact">REQUEST A QUOTE</a>
+        <a class="btn outline" href="#services">EXPLORE SERVICES</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="about-grid">
+        <div>
+          <div class="eyebrow">Who we are</div><h2>Practical solutions. Professional service.</h2>
+          <p class="muted">WIJOS Projects & Services brings project services and digital support together under one growing brand. Our aim is to help clients improve spaces, complete projects and present their businesses professionally.</p>
+          <p class="muted" style="margin-top:14px">We believe in clear communication, reliable workmanship and building long-term relationships with customers and partners.</p>
+        </div>
+        <div class="about-card"><strong>ONE BRAND.</strong><h3>Two service divisions.</h3><p>WIJOS Projects & Services for project work, and WIJOS Digital for website design and online business presence.</p></div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="section-head"><div class="eyebrow">What we do</div><h2>Project services</h2><p class="muted">A clear overview of the services the business intends to offer. Final service availability should be confirmed before accepting a project.</p></div>
+      <div class="cards">
+        <article class="card"><div class="number">01 / BUILD</div><h3>Building & Renovations</h3><p>Building improvements, renovations and general project support.</p></article>
+        <article class="card"><div class="number">02 / FINISH</div><h3>Painting & Maintenance</h3><p>Interior and exterior painting, finishing work and property maintenance.</p></article>
+        <article class="card"><div class="number">03 / MANAGE</div><h3>Project Support</h3><p>Practical coordination and support for residential and commercial projects.</p></article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-head"><div class="eyebrow">Our work</div><h2>Project portfolio</h2><p class="muted">Demonstration gallery. Replace these sample images with genuine photos of completed work and obtain permission before publishing client properties.</p></div>
+      <div class="projects-grid"><div class="project"><span>Building & Construction</span></div><div class="project"><span>Property Improvements</span></div><div class="project"><span>Finishing & Renovation</span></div></div>
+    </section>
+
+    <section class="digital" id="digital">
+      <div class="section-head"><div class="eyebrow">A digital division of WIJOS</div><h2>WIJOS Digital</h2><p>Helping small and growing businesses build a stronger online presence with clean, mobile-friendly websites.</p></div>
+      <div class="cards">
+        <article class="card"><div class="number">01 / DESIGN</div><h3>Business Websites</h3><p>Modern websites that introduce your business, services and contact details.</p></article>
+        <article class="card"><div class="number">02 / SHOWCASE</div><h3>Portfolio Websites</h3><p>Display projects, services, testimonials and business information clearly.</p></article>
+        <article class="card"><div class="number">03 / SUPPORT</div><h3>Website Updates</h3><p>Content updates and basic website support options for existing websites.</p></article>
+      </div>
+    </section>
+
+    <div class="cta"><h2>Have a project or want to improve your online presence?</h2><a class="btn" href="#contact">LET'S TALK</a></div>
+
+    <section class="contact" id="contact">
+      <div class="contact-grid">
+        <div><div class="eyebrow">Get in touch</div><h2>Let's discuss your next project.</h2><p class="muted">Contact WIJOS Projects & Services for project enquiries or WIJOS Digital for website design enquiries.</p>
+          <p style="margin-top:22px"><b>Location:</b> Gauteng, South Africa</p>
+          <p><b>Phone:</b> Add your business phone number</p>
+          <p><b>Email:</b> Add your business email address</p>
+        </div>
+        <form onsubmit="event.preventDefault(); alert('This is a demo form. Connect it to an email or form service before publishing for real enquiries.');">
+          <input aria-label="Your name" placeholder="Your name" required>
+          <input type="email" aria-label="Email address" placeholder="Email address" required>
+          <input aria-label="Phone number" placeholder="Phone number">
+          <textarea aria-label="Tell us about your project" placeholder="Tell us about your project" required></textarea>
+          <button class="btn" type="submit">SEND ENQUIRY</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="brand">WIJOS <span>PROJECTS & SERVICES</span></div><p>Construction, project services and digital solutions. Gauteng, South Africa.</p><p style="margin-top:18px">© 2026 WIJOS Projects & Services. Demonstration website — update all business details and verify services before using commercially.</p></footer>
+</body>
+</html>
